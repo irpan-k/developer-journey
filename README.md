@@ -1,59 +1,53 @@
 # Developer Journey
 
-Welcome to my developer journey!
+Selamat datang di perjalanan belajar saya!
 
-This repository is my personal learning journal, where I document my progress, practice, and exploration in programming, software engineering, web development, and cybersecurity.
+Repository ini merupakan tempat saya mendokumentasikan proses belajar, latihan, eksperimen, dan perkembangan kemampuan di bidang pemrograman, Software Engineering, Web Development, dan Cybersecurity.
 
-My goal is to continuously improve my technical skills through hands-on practice, personal projects, and consistent learning.
+Saya merupakan mahasiswa Teknik Informatika yang sedang berusaha meningkatkan kemampuan teknis melalui pembelajaran teori, praktik langsung, dan pengembangan proyek.
 
-## About This Repository
+## Tentang Repository Ini
 
-This repository contains learning notes, coding exercises, experiments, and documentation from my journey as an Informatics Engineering student.
+Repository ini berisi berbagai catatan pembelajaran, latihan pemrograman, hasil praktik, dan dokumentasi dari materi yang sedang saya pelajari.
 
-Rather than focusing only on finished projects, I also use this space to document the learning process, challenges, and lessons along the way.
+Saya tidak hanya ingin menyimpan hasil akhir, tetapi juga mendokumentasikan proses belajar, kesulitan yang ditemui, dan hal-hal baru yang berhasil dipahami.
 
-## Learning Areas
+## Bidang yang Dipelajari
 
-### Programming Fundamentals
-- C++ fundamentals
-- Basic programming concepts
-- Problem solving and algorithms
+### 1. Pemrograman
+- Dasar-dasar C++
+- Logika dan algoritma pemrograman
+- Latihan pemecahan masalah
 
-### Web Development
-- HTML, CSS, and JavaScript
-- Web application development
-- Frontend and backend fundamentals
+### 2. Web Development
+- HTML, CSS, dan JavaScript
+- Dasar pengembangan aplikasi web
+- Konsep Frontend dan Backend
 
-### Cybersecurity
-- Cybersecurity fundamentals
-- HTTP requests and responses
-- Web security fundamentals
-- Cookies and session management
-- Hands-on security exercises
+### 3. Cybersecurity
+- Dasar-dasar keamanan siber
+- HTTP Request dan Response
+- Web Security
+- Cookie dan Session
+- Latihan keamanan aplikasi web
 
-### Software Engineering
-- Software development concepts
-- Project development
-- Technical documentation
+### 4. Software Engineering
+- Konsep pengembangan perangkat lunak
+- Pembuatan proyek
+- Dokumentasi teknis
 
-## Current Focus
+## Fokus Pembelajaran Saat Ini
 
-- Strengthening programming fundamentals
-- Improving web development skills
-- Exploring web application security
-- Practicing through hands-on exercises
+- Memperkuat dasar-dasar pemrograman.
+- Meningkatkan kemampuan pengembangan web.
+- Mempelajari keamanan aplikasi web.
+- Memperbanyak praktik melalui latihan dan proyek sederhana.
 
-## Learning Approach
+## Tujuan
 
-I believe that learning is a continuous process.
-
-In this repository, I aim to:
-- Document what I learn.
-- Practice concepts through small exercises.
-- Build projects to apply my knowledge.
-- Reflect on mistakes and improvements.
+Saya ingin terus mengembangkan kemampuan teknis, membangun proyek yang bermanfaat, dan memahami bagaimana perangkat lunak dibuat serta diamankan dengan baik.
 
 ---
 
 
-**Learning, building, and improving one step at a time.**
+*Belajar, mencoba, memahami, dan berkembang sedikit demi sedikit.*
