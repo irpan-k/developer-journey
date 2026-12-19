@@ -1,0 +1,12 @@
+# Compiled C++ files
+*.exe
+*.out
+*.o
+*.obj
+
+# IDE
+.vscode/
+
+# Temporary files
+*.tmp
+*.log
