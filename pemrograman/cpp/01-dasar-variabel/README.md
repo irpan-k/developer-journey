@@ -16,6 +16,9 @@ Memahami penggunaan variabel dalam C++ serta mengenal alamat memori tempat varia
 |---|---|
 | `program1.cpp` | Eksperimen variabel dan alamat memori. |
 | `program2.cpp` | Eksperimen tipe data `char`, nilai ASCII, dan alamat memori. |
+| `program3.cpp` | Eksperimen tipe data `string`, `int`, `double`, dan `bool` beserta alamat memori. |
 
 ## Catatan Pembelajaran
 Materi ini menjadi dasar untuk memahami pointer dan pengelolaan memori pada C++.
+
+Catatan lengkap tentang proses program berjalan, global vs local variable, dan operator `&` tersedia di [catatan.md](catatan.md).
