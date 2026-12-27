@@ -43,6 +43,11 @@ Saya tidak hanya ingin menyimpan hasil akhir, tetapi juga mendokumentasikan pros
 - Mempelajari keamanan aplikasi web.
 - Memperbanyak praktik melalui latihan dan proyek sederhana.
 
+## Navigasi Materi
+
+- [Pemrograman C++](pemrograman/cpp/README.md) — dasar variabel, pointer, reference, stack, dan heap.
+- [HTTP Fundamentals](cybersecurity/web-security/http-fundamentals/README.md) — HTTP request, response, header, cookie, dan session.
+
 ## Tujuan
 
 Saya ingin terus mengembangkan kemampuan teknis, membangun proyek yang bermanfaat, dan memahami bagaimana perangkat lunak dibuat serta diamankan dengan baik.
